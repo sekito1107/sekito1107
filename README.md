@@ -44,5 +44,5 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 ---
 
 ### 📫 Contact
-* **X (Twitter):** [@あなたのアカウント](https://twitter.com/sekito1107)
-* **Zenn:** [https://zenn.dev/あなたのアカウント](https://zenn.dev/)
+* **X (Twitter):** [@sekito1107](https://twitter.com/sekito1107)
+* **Zenn:** [](https://zenn.dev/)
