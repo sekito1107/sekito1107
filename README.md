@@ -1,4 +1,4 @@
-### Hi there 👋 I'm [sekito]
+### Hi there 👋 I'm sekito
 
 北海道在住、現在Webエンジニアとして就職活動中です。
 Ruby on Rails を中心に、モダンな技術スタックでの開発・インフラ構築に挑戦しています。
@@ -6,9 +6,9 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 ---
 
 ### 🛠 Tech Stack
-* **Backend:** Ruby 3.4, Ruby on Rails 8.1
+* **Backend:** Ruby, Ruby on Rails
 * **Frontend:** Hotwire (Turbo/Stimulus), Tailwind CSS
-* **Database:** SQLite3 (WAL mode), PostgreSQL
+* **Database:** SQLite3, PostgreSQL
 * **Infrastructure:** Docker, Kamal 2, Linux (Ubuntu), Cloudflare (R2/WAF)
 * **CI/CD:** GitHub Actions
 
@@ -26,12 +26,17 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 
 ---
 
-### 🤝 Team Development Experience
-
-#### フィヨルドブートキャンプ チーム開発
+#### フィヨルドブートキャンプ 学習システム開発
 スクラム開発（アジャイル）チームに参加し、既存システムの機能追加・改修を行いました。
 
-* **担当:** 動画エンコード機能の実装（Transcoder API利用）、非同期処理の実装
+* **主な担当:**
+    * **動画エンコード機能の実装:**
+        * GCP Transcoder API を用いた動画変換処理の実装
+        * Active Job による非同期処理の制御
+    * **フロントエンド・リファクタリング (Vue.js → Vanilla JS):**
+        * Vue.js で実装されていたコメント機能を、リアクティブな挙動を維持したまま素のJavaScript（Stimulus等を使わず）へ移行
+        * 依存ライブラリの削減による保守性向上
+
 * **経験:**
     * GitHub Flow を用いたプルリクエストベースの開発
     * 相互コードレビューによる品質担保
