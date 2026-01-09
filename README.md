@@ -22,7 +22,7 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 
 * **役割:** 企画・デザイン・開発・インフラ構築・コンテンツ制作（個人開発）
 * **技術:** Rails 8, Kamal, SQLite, Litestream, Docker
-* **記事:** 
+* **記事:** [「SQLiteは本番で使えない」は本当か？ 未経験がRails 8 × 格安VPSで負荷試験を乗り越え、PHP学習アプリをリリースしました！](https://zenn.dev/sekito/articles/31c94dec1cc9a3)
 
 ---
 
@@ -44,10 +44,6 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 
 ---
 
-### 📝 Latest Blog Posts
-* 
----
-
 ### 📫 Contact
 * **X (Twitter):** [@sekito1107](https://twitter.com/sekito1107)
-* **Zenn:** [](https://zenn.dev/)
+* **Zenn:** [sekito](https://zenn.dev/sekito)
