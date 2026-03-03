@@ -7,7 +7,7 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 
 ### 🛠 Tech Stack
 * **Backend:** Ruby, Ruby on Rails
-* **Frontend:** Hotwire (Turbo/Stimulus), Tailwind CSS
+* **Frontend:** Hotwire (Turbo/Stimulus), Tailwind CSS, TypeScript
 * **Database:** SQLite3, PostgreSQL
 * **Infrastructure:** Docker, Kamal 2, Linux (Ubuntu), Cloudflare (R2/WAF)
 * **CI/CD:** GitHub Actions
@@ -24,6 +24,13 @@ Ruby on Rails を中心に、モダンな技術スタックでの開発・イン
 * **技術:** Rails 8, Kamal, SQLite, Litestream, Docker
 * **記事:** [「SQLiteは本番で使えない」は本当か？ 未経験がRails 8 × 格安VPSで負荷試験を乗り越え、PHP学習アプリをリリースしました！](https://zenn.dev/sekito/articles/31c94dec1cc9a3)
 
+#### [Rubox](https://rubox.vercel.app/)
+ブラウザ上で動作し、コード入力からシームレスに「るりま（Rubyリファレンスマニュアル）」へアクセスできる学習支援エディタです。
+Ruby WASM × TypeProf × TracePoint を組み合わせ実装。 学習者が公式ドキュメントを引くハードルを下げ、快適なコーディング体験を提供することにこだわって開発しています。
+
+* **役割:** 企画・デザイン・開発・インフラ構築・コンテンツ制作（個人開発）
+* **技術:** Ruby WASM, TypeScript
+* **記事:** [ブラウザにRubyとTypeProfを詰め込む。Ruby WASMで創るWebエディタ『Rubox』](https://zenn.dev/sekito/articles/43971de2a6285a)
 ---
 
 #### フィヨルドブートキャンプ 学習システム開発
